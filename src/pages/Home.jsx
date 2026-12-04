@@ -13,7 +13,7 @@ export default function Home({linkClasses, headingClasses, unorderedListClasses,
                 <PageHeadline text={siteData.siteTagline} />
                 <div className="grid md:grid-cols-[11fr_2.2fr] gap-x-8">
                     <div>
-                        <p>I'm Sean — military veteran, web developer, and since September 2025, living in Rotterdam, Netherlands. This site is a place to share who I am and document the journey.</p>
+                        <p>I'm Sean — military veteran, web developer, and since October 2026, living in Nashville, Tennessee. This site is a place to share who I am and document my journey.</p>
                     </div>
                     <div className="hidden md:block">
                         <img src="/images/sean-davis-headshot.png" alt="Sean's Headshot" className="w-24 h-24 rounded-full" />
@@ -50,7 +50,7 @@ export default function Home({linkClasses, headingClasses, unorderedListClasses,
             <section className="space-y-2">
                 <h2 className={headingClasses}>Background</h2>
                 <p>I grew up in St. Louis, joined the U.S. Army at 18, and served for nine years — including time in Iraq and South Korea. After leaving the service in 2012, I got into web development. I spent years freelancing and was a partner at a software company called Sandhills Development until it was sold in 2021.</p>
-                <p>After that, I went back to school at the University of Missouri&ndash;St. Louis (UMSL). A study abroad program took me to Germany, I visited the Netherlands while I was there, and I decided that's where I wanted to be next. As of January 2026, I have a Dutch residence permit.</p>
+                <p>After that, I went back to school at the University of Missouri&ndash;St. Louis (UMSL). A study abroad program took me to Germany, I visited the Netherlands while I was there, and I decided that's where I wanted to be next. <Link to="/netherlands-journey" className={linkClasses}>I spent a year in the Netherlands</Link>, then moved to Nashville.</p>
             </section>
 
             <section className="space-y-2">
@@ -61,9 +61,8 @@ export default function Home({linkClasses, headingClasses, unorderedListClasses,
             <section className="space-y-2">
                 <h2 className={headingClasses}>Right Now</h2>
                 <ul className={unorderedListClasses}>
-                    <li>Working as an independent contractor in the Netherlands</li>
-                    <li>Learning Dutch — been at it since 2024 (<Link to="/netherlands-journey" className={linkClasses}>read the journey</Link>)</li>
-                    <li>Settling in and figuring out what the next chapter looks like</li>
+                    <li>Working as an independent contractor in Nashville</li>
+                    <li>Rebuilding life in the US with a new perspective after living in Europe</li>
                 </ul>
             </section>
 
@@ -71,10 +70,10 @@ export default function Home({linkClasses, headingClasses, unorderedListClasses,
                 <h2 className={headingClasses}>Explore</h2>
                 <ul className={unorderedListClasses}>
                     <li><Link to="/about" className={linkClasses}>About</Link> — the longer version</li>
-                    <li><Link to="/netherlands-journey" className={linkClasses}>Netherlands Journey</Link> — how the move actually happened</li>
                     <li><Link to="/projects" className={linkClasses}>Projects</Link> — things I've built</li>
                     <li><Link to="/uses" className={linkClasses}>Uses</Link> — tools and setup</li>
                     <li><Link to="/diploma" className={linkClasses}>Diploma</Link> — degree verification</li>
+                    <li><Link to="/netherlands-journey" className={linkClasses}>Netherlands Journey</Link> — how the move actually happened</li>
                 </ul>
             </section>
         </div>

@@ -14,19 +14,13 @@ export default function About({ linkClasses, unorderedListClasses }) {
 
             <p>My time in service included three combat tours to Iraq and a tour in South Korea. I was honorably discharged in early 2012 and moved into web development shortly after.</p>
 
-            <p>For the next nine years I worked remotely as a developer, moving around a fair amount.</p>
+            <p>For the next nine years I worked remotely as a developer, moving around a fair amount. During that time, I lived in <span className={"font-medium text-gray-950 dark:text-white"}>Austin, Texas</span> (2012&ndash;2015), <span className={"font-medium text-gray-950 dark:text-white"}>San Diego, California</span> (2015&ndash;2019), and <span className={"font-medium text-gray-950 dark:text-white"}>Chicago, Illinois</span> (2019&ndash;2021). Late 2021, after selling a company with my partners at Sandhills Development LLC, I returned to <span className={"font-medium text-gray-950 dark:text-white"}>St. Louis, Missouri</span> after nearly 19 years away.</p>
 
-            <ul className={unorderedListClasses}>
-                <li><span className={"font-medium text-gray-950 dark:text-white"}>Austin, Texas</span> - 2012&ndash;2015</li>
-                <li><span className={"font-medium text-gray-950 dark:text-white"}>San Diego, California</span> - 2015&ndash;2019</li>
-                <li><span className={"font-medium text-gray-950 dark:text-white"}>Chicago, Illinois</span> - 2019&ndash;2021</li>
-            </ul>
+            <p>With some room to breathe for the first time in a while, I also returned to school — this time at the University of Missouri-St. Louis (UMSL). I graduated with honors with a Bachelor of Science in Information Systems & Technology.</p>
 
-            <p>Late 2021, after selling a company with my partners at Sandhills Development LLC, I returned to <span className={"font-medium text-gray-950 dark:text-white"}>St. Louis</span> after nearly 19 years away.</p>
+            <p>During my time at UMSL I studied abroad in Bremen, Germany. That trip also took me to the Netherlands — and I knew pretty quickly that I wanted to live there. I started planning the move in July 2024, <Link to="/netherlands-journey" className={linkClasses}>documenting the entire journey</Link>. I lived in <span className={"font-medium text-gray-950 dark:text-white"}>Rotterdam, Netherlands</span> from September 2025 to October 2026.</p>
 
-            <p>With some room to breathe for the first time in a while, I went back to school — this time at the University of Missouri-St. Louis (UMSL). I graduated with honors with a <span className={"font-medium text-gray-950 dark:text-white"}>Bachelor of Science in Information Systems & Technology</span>.</p>
-
-            <p>During my time at UMSL I studied abroad in Bremen, Germany. That trip also took me to the Netherlands — and I knew pretty quickly it was where I wanted to be. I started planning the move in July 2024 and have been <Link to="/netherlands-journey" className={linkClasses}>documenting the journey</Link> since. <span className={"font-medium text-gray-950 dark:text-white"}>I moved to Rotterdam, Netherlands in September 2025.</span> As of January 2026, I have a Dutch residence permit. 🎉</p>
+            <p>Though living in the Netherlands was a great experience, I decided to keep moving. I now live in <span className={"font-medium text-gray-950 dark:text-white"}>Nashville, Tennessee</span>. Let's see how long this lasts.</p>
 
             <p>If you made it this far, I appreciate you. Feel free to <Link to="/contact" className={linkClasses}>reach out</Link>.</p>
 
